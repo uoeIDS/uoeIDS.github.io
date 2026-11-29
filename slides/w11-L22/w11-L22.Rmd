@@ -2,7 +2,7 @@
 title: "Recap and Looking Beyond IDS"
 subtitle: "<br><br> Introduction to Data Science"
 author: "University of Edinburgh"
-date: "<br> 2025/2026"
+date: "<br> 2026/2027"
 output:
   xaringan::moon_reader:
     css: ["./xaringan-themer.css", "./slides.css"]
@@ -440,7 +440,7 @@ for your project presentations and career after IDS...
 
 Please take some time to complete the end-of-semester feedback survey.
 
-You can access it [here](https://forms.office.com/e/x7FJ57A0sZ)
+You can access it [here](https://forms.cloud.microsoft/e/aG1hJswXtt)
 
 ```{r echo=FALSE, out.width="30%"}
 knitr::include_graphics("img/QRCodeIDSfeedback.png")
