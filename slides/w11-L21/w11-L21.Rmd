@@ -147,13 +147,10 @@ University of Edinburgh
   - Keep in mind: usually 1 minute per slide, so aim for about 7-8 slides, no more than 10-12. 
   - Practice with your team! and count your timing as well
   - Points for teamwork: make sure that everyone participates in the presentation. It is a good idea to split specific slides between the group members during the rehearsal. 
-
 --
 
 - Focus on the key points, don't include too much text on slides or irrelevant plots. Get your key findings across.
-
 - Do not include code (set `echo=FALSE` in code chunks) unless absolutely necessary. Show outputs/plots instead. But when presenting a model, make sure the model formula is clearly stated.
-
 - If you have investigated multiple sub-questions, it's probably better to select not more than 2 of them. You will have the opportunity to describe all that you have done on the report.
 
 ---
